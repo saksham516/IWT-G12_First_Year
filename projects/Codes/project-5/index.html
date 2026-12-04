@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Freshers Party 2026</title>
+<style>
+*{box-sizing:border-box}body{font-family:Arial,sans-serif;margin:0;padding:24px;background:#f4f7fb;color:#202b3c;line-height:1.6}header,main,section,article,form{max-width:1000px;margin:18px auto;padding:18px}h1,h2,h3{line-height:1.25}img,video{max-width:100%;height:auto}a{color:#155e9a}input,select,textarea,button{font:inherit;padding:9px;margin:5px 0}button{cursor:pointer}table{border-collapse:collapse;max-width:100%}th,td{padding:8px;border:1px solid #cbd5e1}nav a{margin-right:12px}footer{text-align:center;padding:20px}@media(max-width:650px){body{padding:10px}header,main,section,article,form{padding:12px}}
+
+
+/* Full-page practical layout */
+html{min-height:100%;scroll-behavior:smooth}body{min-height:100vh;display:flex;flex-direction:column;background:linear-gradient(180deg,#eef3fb 0%,#f8fafc 100%)}
+.lab-visual{width:min(1200px,96%);margin:18px auto 24px;overflow:hidden;border-radius:18px;box-shadow:0 14px 35px rgba(20,35,65,.14)}
+.lab-visual img{display:block;width:100%;height:clamp(210px,30vw,330px);object-fit:cover}
+.lab-outcomes{width:min(1200px,96%);margin:24px auto 30px;padding:22px;background:#fff;border:1px solid #dce5f1;border-radius:16px;box-shadow:0 8px 24px rgba(20,35,65,.07)}
+.lab-outcomes h2{margin:0 0 14px;color:#1e3a5f}.outcome-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.outcome-card{padding:16px;border-radius:12px;background:#f0f5fb;border:1px solid #dce7f4}.outcome-card strong{display:block;margin-bottom:5px;color:#244d78}.outcome-card p{margin:0;font-size:.95rem}
+body>header,body>main,body>section,body>form{flex:0 0 auto}
+@media(max-width:700px){.outcome-grid{grid-template-columns:1fr}.lab-visual img{height:220px}.lab-outcomes{padding:16px}}
+
+
+/* A4 practical record: print one experiment on one A4 sheet */
+.a4-report{max-width:980px;margin:28px auto;padding:26px;background:#fff;color:#17243a;border:1px solid #d9e1ec;border-radius:12px;box-shadow:0 8px 24px rgba(20,35,65,.08);font:14px/1.48 Arial,sans-serif}
+.report-top{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid #244d78;padding-bottom:12px;margin-bottom:14px}.report-kicker{font-size:10px;letter-spacing:1.5px;font-weight:bold;color:#55708e}.report-top h1{font-size:24px;line-height:1.15;margin:6px 0;color:#183b62}.report-subtitle{margin:0;color:#65758a;font-size:11px}.report-number{font-size:34px;font-weight:bold;color:#315f8b;line-height:1}.report-number small{display:block;font-size:10px;text-align:right;color:#718096}.report-hero{display:grid;grid-template-columns:190px 1fr;gap:18px;align-items:center;background:#f1f6fb;padding:13px;border-radius:9px;margin-bottom:13px}.report-image{width:100%;height:112px;object-fit:contain;background:#fff;border-radius:7px}.a4-report h2{font-size:13px;color:#214d78;margin:0 0 5px}.a4-report p{margin:0 0 7px}.report-meta{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:10px;color:#52657b;margin-top:8px}.report-columns{display:grid;grid-template-columns:1fr 1fr;gap:14px}.report-block{border:1px solid #dce5ef;border-radius:8px;padding:12px}.report-block ol{margin:4px 0 9px;padding-left:18px}.report-block li{margin:0 0 4px}.report-result{display:grid;grid-template-columns:1.15fr 1fr;gap:14px;margin-top:13px;padding:12px 14px;background:#f5f8fc;border-left:4px solid #315f8b;border-radius:6px}.report-footer{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #cbd5e1;margin-top:14px;padding-top:9px;font-size:10px;color:#52657b}
+@media(max-width:700px){.a4-report{margin:14px;padding:16px}.report-hero{grid-template-columns:1fr}.report-columns,.report-result{grid-template-columns:1fr}.report-image{height:160px}}
+</style>
+
+<style id="chrome-a4-print">
+@page { size: A4 portrait; margin: 0; }
+@media print {
+  html, body { width: 210mm !important; min-height: 297mm !important; margin: 0 !important; padding: 0 !important; }
+  * { box-sizing: border-box !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body {
+    width: 210mm !important; min-height: 297mm !important; height: 297mm !important;
+    padding: 9mm 10mm !important; margin: 0 !important;
+    display: flex !important; flex-direction: column !important; gap: 4mm !important;
+    background: #fff !important; color: #17243a !important; overflow: hidden !important;
+    font-size: 9pt !important; line-height: 1.32 !important;
+  }
+  body > * { max-width: 100% !important; min-width: 0 !important; flex-shrink: 0 !important; }
+  .lab-visual { width: 100% !important; height: 47mm !important; flex: 0 0 47mm !important; margin: 0 !important; overflow: hidden !important; border-radius: 3mm !important; box-shadow: none !important; }
+  .lab-visual img { width: 100% !important; height: 47mm !important; max-height: 47mm !important; object-fit: contain !important; display: block !important; }
+  body > h1 { font-size: 21pt !important; line-height: 1.12 !important; margin: 1mm 0 2mm !important; text-align: center !important; }
+  body > header { padding: 2mm 0 !important; }
+  body > .card, body > article, body > section, body > form, body > main, body > div:not(.lab-visual) {
+    margin-left: 0 !important; margin-right: 0 !important; max-width: 100% !important;
+  }
+  .card { width: 100% !important; padding: 6mm !important; margin: 0 !important; }
+  .learning-notes {
+    display: flex !important; flex-direction: column !important; justify-content: space-between !important;
+    flex: 1 1 0 !important; min-height: 0 !important; width: 100% !important;
+    padding: 5mm !important; margin: 0 !important; border: 1px solid #cbd8e6 !important;
+    border-radius: 3mm !important; background: #f8fbff !important; gap: 4mm !important;
+  }
+  .learning-notes h2 { font-size: 14pt !important; margin: 0 0 2mm !important; color: #214d78 !important; }
+  .learning-notes h3 { font-size: 10.5pt !important; margin: 0 0 2mm !important; color: #244d78 !important; }
+  .learning-notes p, .learning-notes li { font-size: 9pt !important; line-height: 1.35 !important; }
+  .learning-notes p { margin: 1.5mm 0 3mm !important; }
+  .learning-grid { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 5mm !important; }
+  .learning-grid article { padding: 4mm !important; border: 1px solid #d6e1ee !important; border-radius: 2mm !important; background: #fff !important; }
+  .learning-grid ol { margin: 1mm 0 0 !important; padding-left: 5mm !important; }
+  .learning-grid li { margin: 0 0 2mm !important; }
+  .learning-foot { padding: 4mm !important; background: #eaf1f8 !important; border-left: 3px solid #315f8b !important; }
+  img, video { max-width: 100% !important; }
+  table { width: 100% !important; border-collapse: collapse !important; }
+  th, td { padding: 2mm !important; }
+  button, input, select, textarea { font: inherit !important; }
+  a { color: #155e9a !important; text-decoration: none !important; }
+  .a4-report, .report-top, .report-hero, .report-columns, .report-result, .report-footer { display: none !important; }
+}
+</style>
+
+</head>
+<body bgcolor="lightyellow">
+<div class="lab-visual"><img alt="Illustration for College Event Multimedia practical" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjUyMCIgdmlld0JveD0iMCAwIDEyMDAgNTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+Cjx0aXRsZSBpZD0idGl0bGUiPkNvbGxlZ2UgRXZlbnQgTXVsdGltZWRpYTwvdGl0bGU+PGRlc2MgaWQ9ImRlc2MiPklsbHVzdHJhdGlvbiBmb3IgcHJhY3RpY2FsIDU6IEEgY2FtcHVzIGV2ZW50IHBhZ2Ugd2l0aCByaWNoIG1lZGlhPC9kZXNjPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzlhMzQxMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZiOTIzYyIvPjwvbGluZWFyR3JhZGllbnQ+PHBhdHRlcm4gaWQ9ImRvdHMiIHdpZHRoPSIzNCIgaGVpZ2h0PSIzNCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGNpcmNsZSBjeD0iMyIgY3k9IjMiIHI9IjIiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuMTgiLz48L3BhdHRlcm4+PC9kZWZzPgo8cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MjAiIHJ4PSIzMCIgZmlsbD0idXJsKCNiZykiLz48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI1MjAiIHJ4PSIzMCIgZmlsbD0idXJsKCNkb3RzKSIvPgo8Y2lyY2xlIGN4PSIxMDMwIiBjeT0iOTAiIHI9IjE5MCIgZmlsbD0id2hpdGUiIG9wYWNpdHk9Ii4wOCIvPjxjaXJjbGUgY3g9IjEwNTAiIGN5PSI0NjAiIHI9IjIyMCIgZmlsbD0id2hpdGUiIG9wYWNpdHk9Ii4wNyIvPgo8Zz48cmVjdCB4PSIxMTAiIHk9IjIxMCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIxMTYiIHJ4PSIxOCIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuMTIiLz48cGF0aCBkPSJNMTM1IDI0NWgxMDBNMTM1IDI2OGg3Mk0xMzUgMjkxaDg4IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgyIi8+PHJlY3QgeD0iMzI1IiB5PSIyNTIiIHdpZHRoPSIxNTAiIGhlaWdodD0iMTE2IiByeD0iMTgiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIwLjE2Ii8+PHBhdGggZD0iTTM1MCAyODdoMTAwTTM1MCAzMTBoNzJNMzUwIDMzM2g4OCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii44MiIvPjxyZWN0IHg9IjU0MCIgeT0iMjEwIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjExNiIgcng9IjE4IiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC4yIi8+PHBhdGggZD0iTTU2NSAyNDVoMTAwTTU2NSAyNjhoNzJNNTY1IDI5MWg4OCIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii44MiIvPjxyZWN0IHg9Ijc1NSIgeT0iMjUyIiB3aWR0aD0iMTUwIiBoZWlnaHQ9IjExNiIgcng9IjE4IiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iMC4xMiIvPjxwYXRoIGQ9Ik03ODAgMjg3aDEwME03ODAgMzEwaDcyTTc4MCAzMzNoODgiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBvcGFjaXR5PSIuODIiLz48cmVjdCB4PSI5NzAiIHk9IjIxMCIgd2lkdGg9IjE1MCIgaGVpZ2h0PSIxMTYiIHJ4PSIxOCIgZmlsbD0id2hpdGUiIG9wYWNpdHk9IjAuMTYiLz48cGF0aCBkPSJNOTk1IDI0NWgxMDBNOTk1IDI2OGg3Mk05OTUgMjkxaDg4IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgyIi8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5MCA5NSkiPjxyZWN0IHdpZHRoPSIxMzIiIGhlaWdodD0iNDIiIHJ4PSIyMSIgZmlsbD0id2hpdGUiIG9wYWNpdHk9Ii4yIi8+PHRleHQgeD0iNjYiIHk9IjI4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0id2hpdGUiIGZvbnQtd2VpZ2h0PSI3MDAiPklXVCBMQUIgMDU8L3RleHQ+Cjx0ZXh0IHg9IjAiIHk9IjIxNSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIj5Db2xsZWdlIEV2ZW50IE11bHRpbWVkaWE8L3RleHQ+Cjx0ZXh0IHg9IjAiIHk9IjI2NSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuOTIiPkEgY2FtcHVzIGV2ZW50IHBhZ2Ugd2l0aCByaWNoIG1lZGlhPC90ZXh0PjwvZz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTIwIDEwMCkiPjxyZWN0IHdpZHRoPSIxNzAiIGhlaWdodD0iMTI1IiByeD0iMjAiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuMTgiLz48cGF0aCBkPSJNMzggMzhoOTR2NjVIMzh6IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjgiLz48cGF0aCBkPSJNNTYgNThoNThNNTYgNzZoNDBNNTYgOTRoNTAiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMTMzIiBjeT0iMzciIHI9IjEzIiBmaWxsPSIjZmI5MjNjIi8+PC9nPgo8L3N2Zz4="/></div>
+<h1 align="center">
+<font color="blue">FRESHERS PARTY 2026</font>
+</h1>
+<h2 align="center">
+<font color="purple">Welcome to a New Beginning!</font>
+</h2>
+<p align="center">
+<b><font color="green">Celebrate Friendship, Talent and New Opportunities</font></b>
+</p>
+<hr color="blue" size="3"/>
+<h2><font color="red">1. About the Event</font></h2>
+<p>
+Freshers Party 2026 is a special welcome event organized by the
+Computer Science and Engineering Department for newly admitted
+students. It provides an opportunity for students to meet their
+classmates, interact with seniors, and become familiar with
+college life.
+</p>
+<hr color="green"/>
+<h2><font color="red">2. Event Details</font></h2>
+<p>
+<b>Event Name:</b> Freshers Party 2026<br/>
+<b>Department:</b> Computer Science and Engineering<br/>
+<b>Date:</b> To be announced<br/>
+</p>
+<hr color="green"/>
+<h2><font color="purple">3. Event Schedule</font></h2>
+<table border="1" cellpadding="8" cellspacing="0" width="100%">
+<tr bgcolor="lightblue">
+<th>Time</th>
+<th>Activity</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>10:00 AM</td>
+<td>Welcome and Registration</td>
+<td>Registration and welcome of students.</td>
+</tr>
+<tr>
+<td>10:30 AM</td>
+<td>Inauguration</td>
+<td>Opening ceremony and welcome speech.</td>
+</tr>
+<tr>
+<td>11:00 AM</td>
+<td>Dance and Singing</td>
+<td>Musical and cultural performances.</td>
+</tr>
+<tr>
+<td>12:00 PM</td>
+<td>Games and Talent Show</td>
+<td>Fun activities and student performances.</td>
+</tr>
+</table>
+<hr color="green"/>
+<h2><font color="red">4. Activities and Highlights</font></h2>
+<ul>
+<li>
+<b>Dance Performances:</b>
+Students will perform solo and group dances to entertain
+the audience and showcase their creativity.
+</li>
+<li>
+<b>Singing Competition:</b>
+Participants can demonstrate their musical talent through
+solo songs and group performances.
+</li>
+<li>
+<b>Fun Games:</b>
+Interactive games will help students communicate,
+cooperate, and build friendships.
+</li>
+<li>
+<b>Mr. and Ms. Fresher:</b>
+A friendly competition where participants demonstrate
+confidence, creativity, and personality.
+</li>
+</ul>
+<hr color="blue" size="3"/>
+<h2><font color="purple">5. Event Gallery</font></h2>
+<p>
+The gallery represents the excitement, creativity,
+and happiness of a college fresher's party.
+These images can be replaced with photographs from
+the actual celebration.
+</p>
+<img alt="Freshers Party Celebration" height="130" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgNTYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkZyZXNoZXJzIFBhcnR5IENlbGVicmF0aW9uIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzI2M2M3NyIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzc3YjdlNSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPgo8cmVjdCB3aWR0aD0iOTAwIiBoZWlnaHQ9IjU2MCIgcng9IjI4IiBmaWxsPSJ1cmwoI2cpIi8+CjxjaXJjbGUgY3g9IjcyMCIgY3k9IjEzMCIgcj0iMTAwIiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIuMTIiLz48Y2lyY2xlIGN4PSIxNzAiIGN5PSI0NzAiIHI9IjE1MCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iLjEwIi8+CjxyZWN0IHg9IjkwIiB5PSIxMTUiIHdpZHRoPSI3MjAiIGhlaWdodD0iMzMwIiByeD0iMjQiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4xMyIvPgo8dGV4dCB4PSI0NTAiIHk9IjI4NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IndoaXRlIj5GcmVzaGVycyBQYXJ0eSBDZWxlYnJhdGlvbjwvdGV4dD4KPHRleHQgeD0iNDUwIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIyIiBmaWxsPSJ3aGl0ZSIgb3BhY2l0eT0iLjkiPklXVCBQcmFjdGljYWwgUHJvamVjdDwvdGV4dD4KPC9zdmc+" width="200"/>
+<img alt="Students Performing on Stage" height="130" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgNTYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlN0dWRlbnRzIFBlcmZvcm1pbmcgb24gU3RhZ2UiPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjMjYzYzc3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNzdiN2U1Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI5MDAiIGhlaWdodD0iNTYwIiByeD0iMjgiIGZpbGw9InVybCgjZykiLz4KPGNpcmNsZSBjeD0iNzIwIiBjeT0iMTMwIiByPSIxMDAiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9Ii4xMiIvPjxjaXJjbGUgY3g9IjE3MCIgY3k9IjQ3MCIgcj0iMTUwIiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIuMTAiLz4KPHJlY3QgeD0iOTAiIHk9IjExNSIgd2lkdGg9IjcyMCIgaGVpZ2h0PSIzMzAiIHJ4PSIyNCIgZmlsbD0iI2ZmZiIgb3BhY2l0eT0iLjEzIi8+Cjx0ZXh0IHg9IjQ1MCIgeT0iMjg1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSI0OCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0id2hpdGUiPlN0dWRlbnRzIFBlcmZvcm1pbmcgb24gU3RhZ2U8L3RleHQ+Cjx0ZXh0IHg9IjQ1MCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMiIgZmlsbD0id2hpdGUiIG9wYWNpdHk9Ii45Ij5JV1QgUHJhY3RpY2FsIFByb2plY3Q8L3RleHQ+Cjwvc3ZnPg==" width="200"/>
+<img alt="Students Enjoying the Party" height="130" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MDAgNTYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlN0dWRlbnRzIEVuam95aW5nIHRoZSBQYXJ0eSI+CjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMyNjNjNzciLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3N2I3ZTUiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjkwMCIgaGVpZ2h0PSI1NjAiIHJ4PSIyOCIgZmlsbD0idXJsKCNnKSIvPgo8Y2lyY2xlIGN4PSI3MjAiIGN5PSIxMzAiIHI9IjEwMCIgZmlsbD0iI2ZmZmZmZiIgb3BhY2l0eT0iLjEyIi8+PGNpcmNsZSBjeD0iMTcwIiBjeT0iNDcwIiByPSIxNTAiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9Ii4xMCIvPgo8cmVjdCB4PSI5MCIgeT0iMTE1IiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjMzMCIgcng9IjI0IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuMTMiLz4KPHRleHQgeD0iNDUwIiB5PSIyODUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjQ4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSJ3aGl0ZSI+U3R1ZGVudHMgRW5qb3lpbmcgdGhlIFBhcnR5PC90ZXh0Pgo8dGV4dCB4PSI0NTAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IndoaXRlIiBvcGFjaXR5PSIuOSI+SVdUIFByYWN0aWNhbCBQcm9qZWN0PC90ZXh0Pgo8L3N2Zz4=" width="200"/>
+<hr color="green"/>
+<h2><font color="red">6. Music and Video</font></h2>
+<p>
+Music and videos make celebrations more enjoyable.
+Listen to the welcome music and watch a video from
+the celebration using the media players below.
+</p>
+<b><font color="blue">Welcome Music:</font></b>
+<br/><br/>
+<audio controls="">
+<source src="videos/fresher-v.mp3" type="audio/mpeg"/>
+Your browser does not support audio.
+</audio>
+<br/><br/>
+<b><font color="blue">Freshers Party Video:</font></b>
+<br/><br/>
+<video controls="" height="180" width="320">
+<source src="videos/fresher-video.mp4" type="video/mp4"/>
+Your browser does not support video.
+</video>
+<hr color="green"/>
+<h2><font color="red">8. Stay Connected</font></h2>
+<p>
+For more information about the university, courses,
+campus activities, and student opportunities, visit
+the official university website.
+</p>
+<p>
+<a href="https://www.chitkara.edu.in/" target="_blank">
+<b>Visit Chitkara University</b>
+</a>
+</p>
+<hr color="blue" size="3"/>
+<h2 align="center">
+<font color="blue">Thank You for Being Part of Freshers Party 2026!</font>
+</h2>
+<p align="center">
+<b><i>"New Beginnings, New Friendships, Unforgettable Memories!"</i></b>
+</p>
+
+
+
+<section class="learning-notes">
+  <h2>How This Practical Works</h2>
+  <p>HTML5 supports images, audio and video directly in a webpage. The img, audio and video elements allow event information to be presented using different media formats.</p>
+  <div class="learning-grid">
+    <article><h3>Procedure</h3><ol><li>Add event images with meaningful alternative text.</li><li>Embed an audio file with browser controls.</li><li>Embed a video file with controls and suitable dimensions.</li><li>Test the page and confirm that each media element loads and plays.</li></ol></article>
+    <article><h3>What to Notice</h3><p>The event page combines text and multimedia so visitors can view images and use audio and video controls.</p><p>Try changing one value or element at a time. Observe the effect in the browser, then restore the original value and compare the result. This makes it easier to connect the code with the visible output.</p></article>
+  </div>
+  <div class="learning-foot"><strong>Learning outcome:</strong> Explain the purpose of the main HTML elements or CSS properties used in this practical and describe how they affect the displayed webpage.</div>
+</section>
+</body>
+</html>

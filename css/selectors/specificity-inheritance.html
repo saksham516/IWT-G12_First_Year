@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Profile</title>
+
+    <style>
+
+        body {
+            font-family: Verdana, sans-serif;
+            font-size: 13px;
+            color: white;
+            background-color: teal;
+            padding: 12px 18px;
+            text-align: justify;
+        }
+
+        h2, h3 { font-family: Georgia, serif; margin: 8px 0 4px; }
+        h2 { font-size: 24px; }
+        hr { border: 0; border-top: 2px solid lightcyan; margin: 8px 0; }
+        p { color: white; margin: 4px 0; }
+        a { color: yellow; }
+
+        .title { color: yellow; font-size: 17px; }
+
+        #about { border-left: 6px solid yellow; padding-left: 12px; }
+
+        h3.title { border-bottom: 2px solid yellow; }
+        ul.skills li { list-style-type: square; }
+        ol.goals li { color: lightyellow; }
+        #skills .cols { display: flex; gap: 30px; }
+        #skills .cols div { flex: 1; }
+        ul, ol { margin: 4px 0; padding-left: 22px; }
+
+        .note { color: yellow; }
+        #winner, #winner-inline { color: orange; }
+
+        table { width: 100%;
+             border-collapse: collapse;
+             text-align: left;
+             font-size: 12px;
+             margin: 4px 0; }
+
+        th, td { border: 1px solid lightcyan; padding: 2px 8px; }
+        th { background-color: #0b3d3d; }
+
+        .card { color: lightyellow; 
+            font-style: italic;
+            border: 3px dotted yellow; 
+            padding: 4px 14px; }
+        .card p { color: inherit; }
+        .card div { color: inherit; }
+
+        div.info{
+            border: 2px solid yellow;
+            padding: 4px 10px;
+        }
+
+        footer { text-align: center; margin-top: 6px; }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Student Profile: CSS Selectors and Inheritance</h2>
+    </header>
+
+    <!-- Relative Links -->
+    <nav>
+        <a href="#about">About</a>&nbsp
+        <a href="#skills">Skills</a>&nbsp
+        <a href="#specificity">Selectors</a>&nbsp
+        <a href="#inheritance">Inheritance</a>&nbsp
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <section id="about">
+        <h3 class="title">About Me</h3>
+        <p>
+            Hello, I am a Computer Science and Engineering student.
+            I am interested in programming, technology and web development.
+            I enjoy learning new things and improving my coding skills.
+        </p>
+    </section>
+
+    <hr>
+
+    <section id="skills">
+        <h3 class="title">Skills and Goals</h3>
+        <article class="cols">
+            <div>
+                <b>Skills:</b>
+                <ul class="skills">
+                    <li>Programming: C, C++, Python, Java</li>
+                    <li>Web Development: HTML and CSS</li>
+                    <li>Problem Solving: logical thinking</li>
+                    <li>Teamwork: working in a group</li>
+                </ul>
+            </div>
+            <div>
+                <b>Goals:</b>
+                <ol class="goals">
+                    <li>Become a good web developer.</li>
+                    <li>Learn programming languages.</li>
+                    <li>Improve my computer science knowledge.</li>
+                </ol>
+            </div>
+        </article>
+    </section>
+
+    <hr>
+
+    <section id="specificity">
+        <h3 class="title">CSS Selectors</h3>
+        <p>
+            CSS selectors are used to select HTML elements and apply styles to them.
+            If different selectors style the same element, the more specific one is applied.
+        </p>
+
+        <table>
+            <tr>
+                <th>Selector</th>
+                <th>Example</th>
+                <th>Priority</th>
+            </tr>
+            <tr>
+                <td>Element</td>
+                <td>p</td>
+                <td>Low</td>
+            </tr>
+            <tr>
+                <td>Class</td>
+                <td>.note</td>
+                <td>Medium</td>
+            </tr>
+            <tr>
+                <td>ID</td>
+                <td>#winner</td>
+                <td>High</td>
+            </tr>
+            <tr>
+                <td>Inline</td>
+                <td>style=""</td>
+                <td>Highest</td>
+            </tr>
+        </table>
+
+        <p>Normal paragraph: white text.</p>
+        <p class="note">Class selector: yellow text, as class has more specificity than element.</p>
+        <p class="note" id="winner">ID selector: orange text, as id has more specificity than class.</p>
+        <p class="note" id="winner-inline" style="color: lightgreen;">Inline CSS: light green text, as inline styles have the highest specificity.</p>
+    </section>
+
+    <hr>
+
+    <section id="inheritance">
+        <h3 class="title">Inheritance</h3>
+        <p>
+            Inheritance means that child elements can get some styles from their parent.
+            For example, color and font style are inherited, but border and padding are not.
+        </p>
+
+        <div class="card">
+            <p>This paragraph gets the color and italic style from its parent box.</p>
+            <div>This div also inherits the color and italic style.</div>
+        </div>
+    </section>
+
+    <hr>
+
+    <aside>
+        <h3 class="title">Important Notice</h3>
+        <p>
+            CSS selectors help style different elements. When styles conflict,
+            the more specific rule generally gets priority.
+        </p>
+    </aside>
+
+    <hr>
+
+    <section id="contact">
+        <h3 class="title">Contact Information</h3>
+        <div class="info">
+            
+        <p>
+            Email: <a href="https://www.google.com">student@example.com</a> |
+            Profile: <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+        </p>
+        <p>
+            Name: <input type="text" placeholder="Type here">
+            Email: <input type="email" placeholder="name@mail.com">
+        </p>
+        <p>
+            You can also reach me through my social media accounts.Additionally, I am open to collaborations and discussions related to web development and programming.
+        </p>
+    </section>
+
+    <footer>
+        Student Profile<br>
+        <q><i>The science of today is the technology of tomorrow.</i></q> - Edward Teller
+    </footer>
+
+</body>
+
+</html>

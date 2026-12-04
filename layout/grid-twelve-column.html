@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 10px;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Full width */
+.heading {
+    grid-column: span 12;
+}
+
+/* Half width */
+.left {
+    grid-column: span 6;
+}
+
+.right {
+    grid-column: span 6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="box heading">Heading (12 Columns)</div>
+
+    <div class="box left">Left Box (6 Columns)</div>
+
+    <div class="box right">Right Box (6 Columns)</div>
+
+</div>
+
+</body>
+</html>
+

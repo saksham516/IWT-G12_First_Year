@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Registration</title>
+</head>
+
+<body align="justify" bgcolor="thistle" text="indigo">
+
+    <h2>Student Registration Form</h2>
+    <p>Welcome to Harvard University. Please complete the following form to register
+        your student information. The information provided
+        through this form will help organize your basic personal details, academic
+        interests, and other skills. Please ensure that the
+        information entered is accurate and complete before submitting the form.</p>
+
+    <form>
+
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+                    <img src="C:\Users\Rohaan\Desktop\VS code\HTML\project\Harvard_University_coat_of_arms.svg" alt="Harvard University Logo" width="300" align="right">
+
+
+        <!-- Text Field -->
+        <label for="name"><b>Full Name:</b></label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required minlength="3" maxlength="50">
+        <br><br>
+
+        <!-- Phone Number -->
+        <label for="phone"><b>Phone Number:</b></label>
+        <input type="number" id="phone" name="phone" placeholder="Enter your phone number" required minlength="10" maxlength="10" pattern="[0-9]{10}">
+        <br><br>
+
+        <!-- Email -->
+        <label for="email"><b>Email:</b></label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        <br><br>
+
+        <!-- Password -->
+        <label for="password"><b>Password:</b></label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" minlength="8" required>
+        <br><br>
+
+        <!-- Radio Buttons -->
+        <label for="gender"><b>Gender:</b></label><br>
+
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>&nbsp
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <label for="dob"><b >Date of Birth and Local time</b></label>
+        <input type="datetime-local" name="dob" id="dob">
+
+        <br><br>
+             <label><b>Address:</b></label>  <textarea name="Address" placeholder="Enter your Address" required></textarea>
+        </fieldset>
+<br><br>
+<fieldset>
+            <legend><b>Academic Information</b></legend>
+            <!-- Dropdown -->
+            <label><b>Department:</b></label>
+            <p>Harvard University offers a diverse range of courses designed to provide students with a strong academic
+                 foundation while encouraging critical thinking, creativity, and practical learning.
+                 Students can choose courses according to their interests, previous knowledge,
+                 and future career aspirations. The available departments provide opportunities for students to
+                 develop both technical knowledge and a broader understanding of their chosen field of study.</p>
+
+        <select name="department">
+            <optgroup label="Engineering Departments">
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>ME</option>
+                <option>CE</option>
+            </optgroup>
+            <optgroup label="Other Departments">
+                <option>Physics</option>
+                <option>Chemistry</option>
+                <option>Mathematics</option>
+            </optgroup>
+        </select>
+</fieldset>
+
+
+        <!-- Checkboxes -->
+        <h3><label>Skills:</label></h3>
+        <p>Check all that apply:</p>
+        
+    <img src="C:\Users\Rohaan\Desktop\VS code\HTML\project\images (1).jpeg" alt="Harvard University Logo" width="200" align="right">
+
+
+
+        <input type="checkbox" name="skill" value="c">
+        C
+
+        <input type="checkbox" name="skill" value="web">
+        Web Development
+
+        <input type="checkbox" name="skill" value="python">
+        Python
+
+        <input type="checkbox" name="skill" value="java">
+        Java
+
+        <input type="checkbox" name="skill" value="data">
+        Data Analysis
+
+        <br>
+
+
+        <label>Other Skills:</label>
+        <p>Select all that apply:</p>
+
+        <input type="checkbox" name="skill" value="Leadership"> Leadership: The ability to guide and motivate others<br>
+        <input type="checkbox" name="skill" value="Teamwork"> Teamwork: The ability to work effectively with others<br>
+        <input type="checkbox" name="skill" value="Communication"> Communication: The ability to convey information clearly and effectively<br>
+<br>
+        <!-- Buttons -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    .con{
+        background-color: cornsilk;
+        display: flex;
+        gap: 10px;
+        
+        width: 250px;
+        padding: 10px;
+        flex-wrap: wrap;
+        perspective: 500px;
+
+    }
+
+    .box{
+        background-color: crimson;
+        height: 50px;
+        width: 50px;
+        border: 1px solid black;
+        padding: 5px;
+
+
+    }
+
+    .rot1:hover{
+        transform: rotate(45deg);
+        transition: transform 2s;
+        
+    }
+    .rot2:hover{
+        transform: rotate(-25deg);
+        transition: transform 2s;
+    }
+    .rot3:hover{
+        transform: rotateX(150deg);
+        transition: transform 2s;
+    }
+    .sc1:hover{`
+        transform: scale(2);
+        transition: transform 2s;
+    }
+    .sc2:hover{
+        transform: scale(0.5);
+        transition: transform 2s;
+
+    }
+    .sc3:hover{
+        transform: scale(2,0.5);
+        transition: transform 2s;
+    }
+
+    .sq1:hover{
+        transform: skew(25deg);
+        transition: transform 2s;
+    }
+    .sq2:hover{
+        transform: skewY(-25deg);
+        transition: transform 2s;
+    }
+    .sq3:hover{
+        transform: skew(25deg,25deg);
+        transition: transform 2s;
+    }
+    .tr1:hover{
+        transform: translateX(5px);
+        transition: transform 2s;
+    }
+    .tr2:hover{
+        transform: translateY(5px);
+        transition: transform 2s;
+    }
+    .tr3:hover{
+        transform: translateZ(5px);
+        transition: transform 2s;
+    }
+</style>
+
+</head>
+<body>
+    <div class="con">
+        <div class="box rot1">1</div>
+        <div class="box rot2">2</div>
+        <div class="box rot3 ">3</div>
+        <div class="box sc1">4</div>
+        <div class="box sc2">5</div>
+        <div class="box sc3">6</div>
+        <div class="box sq1">7</div>
+        <div class="box sq2">8</div>
+        <div class="box sq3">9</div>
+        <div class="box tr1">10</div>
+        <div class="box tr2">11</div>
+        <div class="box tr3">12</div>
+    </div>
+
+</body>
+</html>

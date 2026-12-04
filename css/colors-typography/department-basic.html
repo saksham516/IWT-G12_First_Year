@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Department</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h3 {
+            color: yellow;
+            font-size: 17px;
+        }
+
+        #notice {
+            border: 2px dashed yellow;
+            padding: 4px 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <img src="banner.svg" alt="CSS Department" width="200" height="67" align="right">
+
+    <header>
+        <h2>Department of CSS Styling</h2>
+        <p>Understanding the fundamentals of website design and styling.</p>
+    </header>
+
+    <!-- Relative Links -->
+    <nav>
+        <a href="#About">About</a>&nbsp
+        <a href="#methods">Methods</a>&nbsp
+        <a href="#selectors">Selectors</a>&nbsp
+        <a href="#colors">Colors</a>&nbsp
+        <a href="#units">Units</a>&nbsp
+        <a href="#fonts">Typography</a>&nbsp
+        <a href="#text">Text</a>&nbsp
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <section id="About">
+        <h3>About CSS</h3>
+
+        <p class="drop">
+            CSS (Cascading Style Sheets) controls the appearance of HTML pages.
+            While HTML provides structure, CSS adds colors, fonts, spacing and layouts,
+            making websites attractive and user-friendly.
+        </p>
+    </section>
+
+    <section id="methods">
+
+        <h3>Three Ways to Add CSS</h3>
+
+        <article>
+            <p>
+                <b>1. Inline CSS:</b>
+                Written in the style attribute of an element. It affects only that element.
+                <span style="color: orange; font-weight: bold;">Inline CSS: orange bold text.</span>
+            </p>
+
+            <p>
+                <b>2. Internal CSS:</b>
+                Written inside the style tag in the head. It styles elements on one page.
+            </p>
+
+            <p>
+                <b>3. External CSS:</b>
+                Written in a separate .css file and linked using the link tag.
+                It can style multiple webpages consistently.
+            </p>
+        </article>
+
+    </section>
+
+    <hr>
+
+    <section id="selectors">
+
+        <h3>Selectors</h3>
+
+        <p>Selectors identify HTML elements to which CSS rules are applied.</p>
+
+        <ul class="two">
+            <li>Element: p { }</li>
+            <li>Class: .box { }</li>
+            <li>ID: #notice { }</li>
+            <li>Group: h2, h3 { }</li>
+        </ul>
+
+    </section>
+
+    <hr>
+
+    <section id="colors">
+
+        <h3>Colors</h3>
+
+        <p>CSS supports different color formats to customize webpage elements.</p>
+
+        <div class="box name">Name: tomato</div>
+        <div class="box rgba">RGBA: rgba(228,87,46,.5)</div>
+
+        <p>Other formats include HEX, RGB and HSL. RGBA also supports transparency.</p>
+
+    </section>
+
+    <hr>
+
+    <section id="units">
+
+        <h3>Units</h3>
+
+        <p>CSS units define measurements for dimensions, spacing and text.</p>
+
+        <div class="bar px">300px: fixed size</div>
+        <div class="bar pct">60%: relative to the parent</div>
+        <div class="bar em">20em: relative to the font size</div>
+        <div class="bar rem">15rem: relative to the root font size</div>
+        <div class="bar vw">40vw: 40% of the window width</div>
+
+    </section>
+
+    <hr>
+
+    <section id="fonts">
+
+        <h3>Typography</h3>
+
+        <p>Typography improves text appearance, readability and visual hierarchy.</p>
+
+        <p class="serif">Serif: Georgia is good for long reading.</p>
+        <p class="sans">Sans-serif: Verdana is clean on screens.</p>
+        <p class="mono">Monospace: Courier New is used for code.</p>
+
+        <p>
+            <span class="bold">Bold weight</span> |
+            <span class="italic">Italic style</span> |
+            <span class="spaced">Letter spacing: 4px</span>
+        </p>
+
+        <p class="tall">
+            Line height: Extra space between lines improves readability,
+            especially in longer paragraphs.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <section id="text">
+
+        <h3>Basic Text Styling</h3>
+
+        <p>CSS text properties control alignment, decoration and formatting.</p>
+
+        <p class="center">Center aligned text.</p>
+        <p class="right">Right aligned text.</p>
+
+        <p>
+            <span class="upper">uppercase</span> |
+            <span class="underline">underline</span> |
+            <span class="shadow">text-shadow</span>
+        </p>
+
+        <p class="indent">
+            Text indent moves the first line inward, improving paragraph presentation.
+        </p>
+
+        <p style="text-align: center; color: lightgreen;">
+            Inline style: centered light green text.
+        </p>
+
+    </section>
+
+    <hr>
+
+    <section id="contact">
+
+        <h3>Contact Information</h3>
+
+        <p>
+            For queries, contact us at
+            <a href="mailto:css@example.com">css@example.com</a> |
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">MDN CSS Reference</a>
+        </p>
+
+    </section>
+
+    <footer>
+
+        CSS Department<br>
+        <q><i>The science of today is the technology of tomorrow.</i></q> - Edward Teller
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Food Menu</title>
+
+    <style>
+
+        body {
+            font-family: Verdana, sans-serif;
+            font-size: 13px;
+            line-height: 1.45;
+            color: #fff8e1;
+            background-color: #3e2723;
+            margin: 0;
+            padding: 12px 18px;
+        }
+
+        h2, h3, h4 { font-family: Georgia, serif;
+             margin: 0 0 4px; }
+
+        h2 { font-size: 24px; }
+
+        h3 { color: #ffca28;
+             font-size: 17px; }
+
+        h4{
+            color: #ffca28;
+            font-size: 15px;
+        }
+
+        hr { border: 0;
+            border-top: 2px solid #8d6e63;
+             margin: 7px 0; }
+
+        a { color: #ffca28; }
+
+      
+        
+        nav {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            gap: 10px;
+            background-color: #5d4037;
+            padding: 8px;
+        }
+
+   
+        
+        .menu { display: flex;
+             flex-wrap: wrap; 
+             gap: 10px; }
+
+        .item {
+            flex: 1 1 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: #5d4037;
+            border-top: 4px solid #ffca28;
+            padding: 8px 10px;
+        }
+        .item p { margin: 0 0 6px; font-size: 12px; }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px dashed #bcaaa4;
+            padding-top: 4px;
+        }
+        .price-row b { color: #ffca28; font-size: 16px; }
+
+        /* Featured item grows twice as much as the others */
+        .featured { flex: 2 1 200px; }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Spice Garden Menu</h2>
+    </header>
+
+    
+    
+    <nav>
+        <a href="#starters">Starters</a>
+        <a href="#mains">Main Course</a>
+        <a href="#desserts">Desserts</a>
+        <a href="#drinks">Drinks</a>
+        
+    </nav>
+
+    <hr>
+
+    <section id="starters">
+        <h3>Starters</h3>
+        <div class="menu">
+            <div class="item">
+                <h4>Paneer Tikka</h4>
+                <p>Grilled cottage cheese with mint chutney.</p>
+                <div class="price-row">
+                    <p>Serves 2</p>
+                    <b>$8</b>
+                </div>
+            </div>
+            <div class="item">
+                <h4>Veg Spring Rolls</h4>
+                <p>Crispy rolls with sweet chili sauce.</p>
+                <div class="price-row">
+                    <p>6 pieces</p>
+                    <b>$6</b>
+                </div>
+            </div>
+            <div class="item">
+                <h4>Tomato Soup</h4>
+                <p>Tomatoes slow cooked with basil and cream.</p>
+                <div class="price-row">
+                    <p>Bowl</p>
+                    <b>$5</b>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="mains">
+        <h3>Main Course</h3>
+        <div class="menu">
+            <div class="item">
+                <h4>Butter Chicken</h4>
+                <p>Chicken in a creamy tomato gravy with naan.</p>
+                <div class="price-row">
+                    <p>Serves 1</p>
+                    <b>$12</b>
+                </div>
+            </div>
+            <div class="item">
+                <h4>Dal Makhani</h4>
+                <p>Black lentils cooked overnight with butter.</p>
+                <div class="price-row">
+                    <p>Serves 1</p>
+                    <b>$10</b>
+                </div>
+            </div>
+            <div class="item">
+                <h4>Veg Biryani</h4>
+                <p>Fragrant rice with vegetables and raita.</p>
+                <div class="price-row">
+                    <p>Serves 1</p>
+                    <b>$11</b>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="desserts">
+        <h3>Desserts</h3>
+        <div class="menu">
+            <div class="item">
+                <h4>Gulab Jamun</h4>
+                <p>Warm milk dumplings in sugar syrup.</p>
+                <div class="price-row">
+                    <p>3 pieces</p>
+                    <b>$4</b>
+                </div>
+            </div>
+            <div class="item">
+                <h4>Kulfi</h4>
+                <p>Frozen milk dessert with pistachio.</p>
+                <div class="price-row">
+                    <p>1 stick</p>
+                    <b>$4</b>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="drinks">
+        <h3>Drinks</h3>
+        <div class="menu">
+            <div class="item">
+                <h4>Masala Chai</h4>
+                <p>Tea brewed with milk, ginger and cardamom.</p>
+                <div class="price-row">
+                    <p>Cup</p>
+                    <b>$2</b>
+                </div>
+            </div>
+            <div class="item featured">
+                <h4>Mango Lassi</h4>
+                <p>Thick chilled yogurt drink blended with ripe mango and a pinch of cardamom.</p>
+                <div class="price-row">
+                    <p>Glass</p>
+                    <b>$4</b>
+                </div>
+            </div>
+            <div class="item">
+                <h4>Fresh Lime Soda</h4>
+                <p>Lime juice with soda, sweet or salted.</p>
+                <div class="price-row">
+                    <p>Glass</p>
+                    <b>$3</b>
+                </div>
+            </div>
+            <div class="item">
+                <h4>Cold Coffee</h4>
+                <p>Chilled coffee blended with milk and ice.</p>
+                <div class="price-row">
+                    <p>Glass</p>
+                    <b>$4</b>
+                </div>
+            </div>
+            <div class="item">
+                <h4>Rose Milk</h4>
+                <p>Cold milk flavored with rose syrup.</p>
+                <div class="price-row">
+                    <p>Glass</p>
+                    <b>$3</b>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <aside>
+        <h3>Important Notice</h3>
+        <p>Tables can be booked from 12 PM to 10 PM. Please tell us about any food allergies when you order.Also tell us about any dietary restrictions.You can also call us at (123) 456-7890.</p>
+    </aside>
+
+    <hr>
+
+
+
+</body>
+
+</html>

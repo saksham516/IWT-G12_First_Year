@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Daily Bulletin</title>
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        
+
+        
+        body {
+            font-family: Verdana, sans-serif;
+            font-size: 100%;
+            line-height: 1.5;
+            color: #212121;
+            margin: 0;
+        }
+
+        h1, h2, h3, h4 { font-family: Georgia, serif; }
+
+        header { background-color: #b71c1c;
+             color: white; 
+             text-align: center;
+              padding: 0.4rem; }
+        header h1 { font-size: 8vw;
+             margin: 0; }
+        header p { margin: 0; }
+
+        nav { display: flex; 
+            flex-direction: column; 
+            background-color: #212121; }
+        nav a { color: white; 
+            text-decoration: none;
+             padding: 0.35rem 1rem;
+              border-bottom: 1px solid #424242; }
+        nav a:hover { background-color: #b71c1c; }
+
+        .hero {
+            height: 7vh;
+            min-height: 45px;
+            background-color: #455a64;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 5%;
+        }
+        .hero h2 { font-size: 5vw; margin: 0; }
+
+
+        .layout { padding: 0.5rem 0.75rem; }
+        h3 { margin: 0.35rem 0; font-size: 1.1rem; }
+
+        .news { display: flex; 
+            flex-direction: column;
+             gap: 0.5rem; }
+        .story { background-color: #f5f5f5; border-left: 5px solid #b71c1c; padding: 0.4rem 0.7rem; }
+        .story h4 { margin: 0 0 0.25rem; }
+        .story p { margin: 0; font-size: 0.85rem; line-height: 1.4; }
+
+        aside { background-color: #e3f2fd;
+             padding: 0.5rem 0.75rem; 
+             margin-top: 0.5rem; }
+        aside ul { margin: 0; 
+            padding-left: 1.2rem;
+             font-size: 0.85rem;
+              columns: 2; }
+
+        #contact { padding: 0 0.75rem; }
+        #contact p { margin: 0.25rem 0; }
+        a { color: #0d47a1; }
+        footer { background-color: #212121; color: white; text-align: center; padding: 0.5rem; margin-top: 0.5rem; }
+
+        
+        @media (min-width: 600px) {
+            header h1 { font-size: 2rem; }
+            .hero h2 { font-size: 1.6rem; }
+            nav { flex-direction: row; justify-content: center; }
+            nav a { border-bottom: 0; }
+            .news { flex-direction: row; flex-wrap: wrap; }
+            .story { flex: 1 1 calc(50% - 1rem); }
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>The Daily Bulletin</h1>
+        <p>Latest news from your city</p>
+    </header>
+
+    <!-- Relative Links -->
+    <nav>
+        <a href="#top">Top Stories</a>
+        <a href="#tech">Technology</a>
+        <a href="#sports">Sports</a>
+        <a href="#trending">Trending</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">
+        <h2>Today's Headlines</h2>
+    </div>
+
+    <div class="layout">
+
+        <main>
+
+            <section id="top">
+                <h3>Top Stories</h3>
+                <div class="news">
+                    <article class="story">
+                        <h4>City opens new metro line</h4>
+                        <p>The line connects the airport to the city center and will carry thousands of riders daily. And will be a major asset for the city's transportation infrastructure.</p>
+                    </article>
+                    <article class="story">
+                        <h4>Schools add coding classes</h4>
+                        <p>Students from grade six will learn basic programming in the new curriculum. This initiative aims to prepare them for the digital age.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="tech">
+                <h3>Technology</h3>
+                <div class="news">
+                    <article class="story">
+                        <h4>Phones focus on battery life</h4>
+                        <p>Makers are choosing longer battery life over thinner designs this year. This shift reflects the growing demand for devices that can last throughout the day without needing frequent charging.</p>
+                    </article>
+                    <article class="story">
+                        <h4>Developers favor simple pages</h4>
+                        <p>Light, fast pages that adapt to any screen are replacing heavy designs. This approach improves user experience and reduces load times.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section id="sports">
+                <h3>Sports</h3>
+                <div class="news">
+                    <article class="story">
+                        <h4>Home team wins the final</h4>
+                        <p>A late goal gave the hosts a 2-1 win in front of a packed stadium.</p>
+                    </article>
+                    <article class="story">
+                        <h4>Marathon registrations open</h4>
+                        <p>Runners can sign up for the 5 km, 10 km and full distance races.</p>
+                    </article>
+                </div>
+            </section>
+
+        </main>
+
+        <aside>
+            <h3 id="trending">Trending</h3>
+            <ul>
+                <li>Metro line opens to the public</li>
+                <li>Coding classes begin in schools</li>
+                <li>Solar power reaches the market</li>
+                <li>Hackathon winners announced</li>
+                <li>Marathon registrations open</li>
+                <li>Cricket league starts this winter</li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <section id="contact">
+        <h3>Contact Information</h3>
+        <p>Send tips to <a href="mailto:news@example.com">news@example.com</a></p>
+    </section>
+
+    <footer>
+        The Daily Bulletin<br>
+        <q><i>The science of today is the technology of tomorrow.</i></q> - Edward Teller
+    </footer>
+
+</body>
+
+</html>

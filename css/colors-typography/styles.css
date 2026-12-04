@@ -1,0 +1,59 @@
+body {
+    font-family: Verdana, sans-serif;
+    background-color: white;
+    color: #333;
+    text-align: justify;
+    margin: 5px;
+}
+
+/* Group selector */
+h2, h3 {
+    font-family: Georgia, serif;
+}
+
+
+
+/* Colors */
+.box {
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.name { background-color: tomato; }
+.rgba { background-color: rgba(228, 87, 46, 0.5); }
+
+
+/* Units */
+.bar {
+    background-color: #0b3d3d;
+    margin: 5px 0;
+    padding: 5px;
+}
+
+.px  { width: 300px;
+color: white; }
+.pct { width: 60%; 
+color: white; }
+.em  { width: 20em; 
+color: white; }
+.rem { width: 15rem; 
+    color: white; }
+.vw  { width: 40vw; 
+color: white; }
+
+
+.serif  { font-family: Georgia, serif; }
+.sans   { font-family: Verdana, sans-serif; }
+.mono   { font-family: "Courier New", monospace; }
+.bold   { font-weight: bold; }
+.italic { font-style: italic; }
+.tall   { line-height: 2.2; }
+.spaced { letter-spacing: 4px; }
+
+.center    { text-align: center; }
+.right     { text-align: right; }
+.upper     { text-transform: uppercase; }
+.underline { text-decoration: underline; }
+.shadow    { text-shadow: 2px 2px 4px black; font-size: 24px; }
+.indent    { text-indent: 30px; }
+
