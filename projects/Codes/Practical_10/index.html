@@ -1,0 +1,132 @@
+<html>
+<head>
+    <meta name="description" content="Student portal for college courses and registration">
+    <title>Student Portal - Chitkara University</title>
+</head>
+
+<body bgcolor="white" text="black">
+
+    <header>
+        <h1 align="center">
+            <font color="blue">Chitkara University</font>
+        </h1>
+
+        <h3 align="center">
+            <font color="black">Student Information Portal</font>
+        </h3>
+
+        <nav>
+            <a href="#courses"><font color="blue">Courses</font></a> |
+            <a href="#registration"><font color="blue">Registration</font></a>
+        </nav>
+    </header>
+
+    <hr color="blue">
+
+    <main>
+        <section id="home">
+            <img src="10.jpg" alt="Student Portal" width="130" height="130" align="right">
+
+            <h2>
+                <font color="blue">Welcome to the Student Portal</font>
+            </h2>
+
+            <p>
+                The student portal provides useful information about college
+                courses, registration, and academic updates. Students can
+                explore available programs and register for their preferred course.
+            </p>
+        </section>
+
+        <br clear="all">
+        <hr color="blue">
+
+        <section id="courses">
+            <h2>
+                <font color="blue">Available Courses</font>
+            </h2>
+
+            <article>
+                <h3>
+                    <font color="black">1. Computer Science Engineering</font>
+                </h3>
+                <p>Learn programming, databases, networking, and web development.</p>
+            </article>
+
+            <article>
+                <h3>
+                    <font color="black">2. Business Administration</font>
+                </h3>
+                <p>Develop skills in management, marketing, finance, and business.</p>
+            </article>
+
+            <article>
+                <h3>
+                    <font color="black">3. Information Technology</font>
+                </h3>
+                <p>Explore software development, information systems, and technology.</p>
+            </article>
+        </section>
+
+        <hr color="blue">
+
+        <section id="registration">
+            <h2>
+                <font color="blue">Student Registration</font>
+            </h2>
+
+            <p>Complete the form below. Fields marked with * are compulsory.</p>
+
+            <form>
+                <label for="name">Full Name: *</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email: *</label>
+                <input type="email" id="email" name="email" required>
+
+                <br><br>
+
+                <label for="password">Password: *</label>
+                <input type="password" id="password" name="password" minlength="8" required>
+
+                <p>Gender:
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </p>
+
+                <label for="course">Select Course: *</label>
+
+                <select id="course" name="course" required>
+                    <option value="">Choose a course</option>
+                    <option value="CSE">Computer Science</option>
+                    <option value="BBA">Business Administration</option>
+                    <option value="IT">Information Technology</option>
+                </select>
+
+                <p>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the registration terms. *</label>
+                </p>
+
+                <button type="submit">
+                    <font color="blue">Register</font>
+                </button>
+
+                <button type="reset">
+                    <font color="black">Clear Form</font>
+                </button>
+            </form>
+        </section>
+
+        <hr color="blue">
+
+    </main>
+
+</body>
+</html>

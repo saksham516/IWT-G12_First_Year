@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Product Cards</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    padding: 35px;
+    font-family: Arial, sans-serif;
+    background: #f3f5f9;
+}
+h1 {
+    text-align: center;
+    color: #253b60;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+.card {
+    width: 260px;
+    min-height: 280px;
+    padding: 22px;
+    background: white;
+    border: 1px solid #d9e0eb;
+    border-radius: 12px;
+}
+.icon {
+    font-size: 42px;
+}
+.price {
+    color: #176b58;
+    font-size: 22px;
+    font-weight: bold;
+}
+.button {
+    display: inline-block;
+    padding: 10px 16px;
+    color: white;
+    background: #3157a4;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Responsive baseline and media handling */
+img,video {
+    max-width:100%;
+    height:auto
+}
+
+
+/* Full-page practical layout */
+html {
+    min-height:100%;
+    scroll-behavior:smooth
+}
+body {
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background:linear-gradient(180deg,#eef3fb 0%,#f8fafc 100%)
+}
+.lab-visual {
+    width:min(1200px,96%);
+    margin:18px auto 24px;
+    overflow:hidden;
+    border-radius:18px;
+    box-shadow:0 14px 35px rgba(20,35,65,.14)
+}
+.lab-visual img {
+    display:block;
+    width:100%;
+    height:clamp(210px,30vw,330px);
+    object-fit:cover
+}
+.lab-outcomes {
+    width:min(1200px,96%);
+    margin:24px auto 30px;
+    padding:22px;
+    background:#fff;
+    border:1px solid #dce5f1;
+    border-radius:16px;
+    box-shadow:0 8px 24px rgba(20,35,65,.07)
+}
+.lab-outcomes h2 {
+    margin:0 0 14px;
+    color:#1e3a5f
+}
+.outcome-grid {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:14px
+}
+.outcome-card {
+    padding:16px;
+    border-radius:12px;
+    background:#f0f5fb;
+    border:1px solid #dce7f4
+}
+.outcome-card strong {
+    display:block;
+    margin-bottom:5px;
+    color:#244d78
+}
+.outcome-card p {
+    margin:0;
+    font-size:.95rem
+}
+body>header,body>main,body>section,body>form {
+    flex:0 0 auto
+}
+@media(max-width:700px) {
+    .outcome-grid {
+        grid-template-columns:1fr
+    }
+    .lab-visual img {
+        height:220px
+    }
+    .lab-outcomes {
+        padding:16px
+    }
+}
+
+
+
+
+</head>
+<body>
+<div class="lab-visual"><img alt="Illustration for Product Layout Box Model practical" src="../images/lab-13-visual.png"/></div>
+<h1>Featured Products</h1>
+<main class="cards">
+<article class="card"><div class="icon">🎧</div><h2>Headphones</h2><p>Comfortable sound for everyday use.</p><p class="price">₹1,499</p><a class="button" href="#">View product</a></article>
+<article class="card"><div class="icon">⌚</div><h2>Smart Watch</h2><p>Track activity and stay connected.</p><p class="price">₹2,999</p><a class="button" href="#">View product</a></article>
+<article class="card"><div class="icon">🎒</div><h2>Backpack</h2><p>A practical bag for campus life.</p><p class="price">₹899</p><a class="button" href="#">View product</a></article>
+</main>
+
+
+
+<section class="learning-notes">
+<h2>How This Practical Works</h2>
+<p>Flexbox is a one-dimensional layout system for arranging items in a row or column. Properties such as display, justify-content, align-items, gap and flex-wrap control alignment and spacing.</p>
+<div class="learning-grid">
+<article><h3>Procedure</h3><ol><li>Create a parent container with several child items.</li><li>Set the parent to display:flex.</li><li>Change the direction and alignment properties.</li><li>Adjust gap and wrapping, then observe how the items respond.</li></ol></article>
+<article><h3>What to Notice</h3><p>The layout demonstrates flexible alignment and spacing of items along a main axis and cross axis.</p><p>Try changing one value or element at a time. Observe the effect in the browser, then restore the original value and compare the result. This makes it easier to connect the code with the visible output.</p></article>
+</div>
+<div class="learning-foot"><strong>Learning outcome:</strong> Explain the purpose of the main HTML elements or CSS properties used in this practical and describe how they affect the displayed webpage.</div>
+</section>
+</body>
+</html>
