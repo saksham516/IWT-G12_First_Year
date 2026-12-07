@@ -1,0 +1,5 @@
+AIM
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+PROJECT EXPLANATION
+This practical explains how a client and server communicate over a network. It describes the roles of the client, server, network and database, and explains the HTTP request–response cycle. It introduces common HTTP methods, request and response structures, and status codes. The practical also demonstrates how to use the Network panel in Google Chrome Developer Tools to inspect website requests, response headers, status codes, returned data and request timing. This helps understand how web pages load and how developers can identify missing resources, slow responses and server errors.
