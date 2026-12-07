@@ -1,0 +1,5 @@
+AIM
+To demonstrate CSS transform and animation effects on webpage elements.
+
+PROJECT EXPLANATION
+This project explores motion effects using CSS. It demonstrates how transforms can change the position, size or appearance of an element and how animations can create movement over time. The page combines visual examples with styling to show how effects can make an interface more engaging. The practical helps develop an understanding of CSS transitions, transforms and keyframe animations while keeping the effects within a webpage design.

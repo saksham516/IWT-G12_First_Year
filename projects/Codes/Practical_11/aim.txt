@@ -1,0 +1,5 @@
+AIM
+To understand the basics of CSS and apply styling rules to an HTML webpage.
+
+PROJECT EXPLANATION
+This project introduces Cascading Style Sheets (CSS), which are used to control the appearance of HTML elements. The webpage demonstrates how styles can change text, colours, spacing, backgrounds and the overall presentation of content. It provides a practical way to observe how CSS rules affect webpage elements and how a consistent design can improve readability. The practical also helps explain the relationship between HTML structure and CSS presentation.

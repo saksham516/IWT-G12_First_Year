@@ -1,0 +1,5 @@
+AIM
+To understand the steps involved in publishing a website using GitHub Pages.
+
+PROJECT EXPLANATION
+This project provides a guide to publishing a website online with GitHub Pages. It presents the deployment steps in an ordered format and explains the basic process of preparing website files, placing them in a GitHub repository and enabling GitHub Pages. The page uses headings, lists and note sections to make the instructions easy to follow. The practical introduces a simple method of hosting a static website and sharing it through a public web address.

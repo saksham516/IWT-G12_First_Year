@@ -1,0 +1,5 @@
+AIM
+To create a detailed student registration form using HTML form elements.
+
+PROJECT EXPLANATION
+This project is a themed Hogwarts student registration form. It collects personal information such as name, email, date of birth and contact details, along with admission preferences, house selection, previous school details and magical equipment choices. It also includes subject and ability selections. The project demonstrates common form controls such as text fields, password fields, date inputs, radio buttons, checkboxes and drop-down lists, arranged into logical sections for easier completion.

@@ -1,0 +1,5 @@
+AIM
+To build a student portal using navigation, course cards and an enquiry form.
+
+PROJECT EXPLANATION
+This project creates a student portal with a navigation bar, course cards and a contact or enquiry form. The course cards summarize subjects such as Web Technology, Programming and Mathematics, while the form allows a visitor to enter details and send an enquiry. The practical explains the main features of the portal and demonstrates how page sections, repeated card layouts and form controls can work together. It also introduces responsive behaviour and the use of Bootstrap classes.

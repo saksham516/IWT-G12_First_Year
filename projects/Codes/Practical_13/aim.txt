@@ -1,0 +1,5 @@
+AIM
+To design product cards that display product information in a consistent layout.
+
+PROJECT EXPLANATION
+This project creates a featured-products section containing cards for items such as headphones, a smartwatch and a backpack. Each card groups product information in a compact format so visitors can compare the items easily. HTML provides the structure, while CSS controls the card layout, spacing, colours, borders and visual presentation. The practical demonstrates how repeated content can be displayed consistently using a card-based design.

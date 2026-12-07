@@ -1,0 +1,5 @@
+AIM
+To design a webpage announcing and presenting a college Freshers Party.
+
+PROJECT EXPLANATION
+This project provides information about Freshers Party 2026. It includes an introduction to the event, event details, a schedule, activities and highlights, a gallery, and music or video content. The page is intended to welcome new students and share useful event information in one place. It demonstrates how HTML can organize event content and how images, media, links and CSS styling can make an event webpage more attractive and informative.

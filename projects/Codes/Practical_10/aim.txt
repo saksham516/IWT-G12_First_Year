@@ -1,0 +1,5 @@
+AIM
+To design a student information portal with course details and a registration form.
+
+PROJECT EXPLANATION
+This project presents a university student portal where visitors can explore available programmes and register for a preferred course. It includes information about Computer Science Engineering, Business Administration and Information Technology, followed by a student registration section. The webpage demonstrates the use of headings, descriptive text, navigation and form controls to create a simple information and registration interface for a college.

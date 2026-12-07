@@ -1,0 +1,5 @@
+AIM
+To create a webpage that provides information about a Computer Science and Engineering course.
+
+PROJECT EXPLANATION
+This project displays course-related information in a structured format. It explains the course, lists subjects such as programming, web development and mathematics, and presents a semester-wise syllabus, course details and career opportunities. The page helps visitors understand the topics covered during the programme and the skills students can develop. It demonstrates the use of headings, paragraphs, lists, links and page sections to make educational information easy to read and navigate.

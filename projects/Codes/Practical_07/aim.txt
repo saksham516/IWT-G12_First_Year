@@ -1,0 +1,5 @@
+AIM
+To design a college student registration form for collecting personal and academic details.
+
+PROJECT EXPLANATION
+This project provides a registration form for college students. The personal information section collects details such as name, email, phone number, password, age, date of birth and gender. The academic section asks for a roll number, course, year of study, department and Class 12 percentage. It demonstrates how HTML labels and form controls can be used to collect different types of information in a clear and organized layout.

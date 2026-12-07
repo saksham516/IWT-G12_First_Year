@@ -1,0 +1,5 @@
+AIM
+To develop an informational webpage describing B.Tech Computer Science and Engineering courses.
+
+PROJECT EXPLANATION
+This project presents information about the CSE department and its popular courses. It introduces subjects including Programming in C, Web Development and Database Management Systems, and describes the skills and technologies students can learn. It also includes student and university information. The webpage demonstrates how educational content can be divided into sections and presented using HTML structure and CSS design so that students can easily explore course details.

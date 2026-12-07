@@ -1,0 +1,5 @@
+AIM
+To create a digital campus notice board for displaying important notices.
+
+PROJECT EXPLANATION
+This project presents a notice board webpage where campus information and announcements can be displayed in an organized list. Each notice is arranged so that visitors can scan the information easily. HTML provides the structure for the notices, and CSS is used to style the headings, notice items, spacing and colours. The practical demonstrates how a digital notice board can make important updates easier to read and access.

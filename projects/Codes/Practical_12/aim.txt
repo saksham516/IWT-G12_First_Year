@@ -1,0 +1,5 @@
+AIM
+To create and style a student profile webpage using HTML and CSS.
+
+PROJECT EXPLANATION
+This project displays student profile information in a clean webpage layout. It uses HTML to organize the profile content and CSS to control its appearance, including spacing, colours, typography and alignment. The practical demonstrates how related information can be grouped into sections or profile areas so that it is easy to scan. It provides practice in combining page structure with styling to create a simple, presentable profile.

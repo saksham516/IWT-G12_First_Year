@@ -1,0 +1,5 @@
+AIM
+To prepare a website maintenance checklist and schedule for regular website updates.
+
+PROJECT EXPLANATION
+This project presents a website maintenance checklist with tasks and a suggested maintenance schedule. It highlights the importance of reviewing website content, checking links and pages, keeping information current and monitoring the overall condition of a site. The checklist organizes maintenance activities into readable items, while the schedule helps plan when tasks should be carried out. The practical demonstrates how a webpage can communicate routine maintenance steps clearly.

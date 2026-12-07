@@ -1,0 +1,5 @@
+AIM
+To create a personal profile webpage using HTML and CSS.
+
+PROJECT EXPLANATION
+This project presents a student's personal information in a simple webpage. It contains sections for introduction, education, interests, technical skills, strengths, career goals and contact information. The page demonstrates how headings, paragraphs, lists, links and basic styling can be used to arrange personal details in a clear and readable format. It also provides practice in organizing webpage content into meaningful sections and creating a simple personal portfolio.

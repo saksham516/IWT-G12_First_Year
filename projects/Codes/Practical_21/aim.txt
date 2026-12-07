@@ -1,0 +1,5 @@
+AIM
+To create a college fest webpage with a gallery of event highlights.
+
+PROJECT EXPLANATION
+This project presents a college fest webpage and a gallery of event highlights. The gallery arranges visual items in a grid so that visitors can browse the displayed fest content. HTML is used for the page structure and image or gallery captions, while CSS controls the grid, spacing, backgrounds and responsive layout. The practical demonstrates how a visual event page can showcase campus activities in an organized and attractive format.

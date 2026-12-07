@@ -1,0 +1,5 @@
+AIM
+To create a responsive webpage layout using the Bootstrap grid system.
+
+PROJECT EXPLANATION
+This project demonstrates a student learning hub layout and introduces the Bootstrap grid concept. The grid divides a page into rows and columns so that content can be arranged neatly across different screen sizes. The webpage includes learning-related sections and demonstrates how layout classes and responsive design principles help content adjust to available screen width. It provides practice in organizing page sections and building layouts that work on desktop and smaller devices.

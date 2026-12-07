@@ -1,0 +1,5 @@
+AIM
+To design an informational webpage for the Computer Science and Engineering department of Chitkara University.
+
+PROJECT EXPLANATION
+This project introduces the CSE department through a structured university webpage. It includes a welcome section, information about the department, subjects, learning activities and available facilities. The content explains areas such as programming, web development, databases, computer networks and data structures. The webpage demonstrates how HTML elements and CSS styling can present institutional information in an organized way and help visitors understand the department and its learning environment.

@@ -1,0 +1,5 @@
+AIM
+To create a college student portal showing academic information and student services.
+
+PROJECT EXPLANATION
+This project demonstrates a basic student portal with a dashboard and navigation links. It displays student details, current courses, assignment deadlines and a feedback section. Students can review sample academic information, view course and assignment summaries, and enter feedback through a form. The project shows how a webpage can bring related student services together and demonstrates the use of navigation, content sections, links and form elements.

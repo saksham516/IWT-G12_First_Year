@@ -1,0 +1,5 @@
+AIM
+To create a campus cafe menu webpage using HTML and CSS.
+
+PROJECT EXPLANATION
+This project presents a simple menu for a campus cafe. It displays food and drink items such as a veg sandwich, masala pasta, cold coffee and a fruit bowl. The menu groups each item with its information in a readable layout. HTML is used to organize the content, and CSS improves its appearance through typography, colours, spacing and layout. The practical demonstrates how a small business menu can be presented clearly on a webpage.

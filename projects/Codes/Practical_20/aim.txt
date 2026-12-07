@@ -1,0 +1,5 @@
+AIM
+To design a college portal containing college information, programmes and an enquiry form.
+
+PROJECT EXPLANATION
+This project presents a college portal with sections about the college, its programmes and a quick enquiry form. The layout organizes general information and programme details alongside a form where visitors can enter their contact information. HTML structures the content and form, while CSS styles the page and arranges its main sections. The practical demonstrates how a college website can provide essential information and a simple way for visitors to make contact.

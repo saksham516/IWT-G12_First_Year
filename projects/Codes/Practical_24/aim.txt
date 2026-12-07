@@ -1,0 +1,5 @@
+AIM
+To develop a campus community webpage that introduces clubs and upcoming events.
+
+PROJECT EXPLANATION
+This project creates a Campus Connect webpage to help students discover campus communities. It features club cards for groups such as the Coding Club, Design Society and Photography Club, along with information about upcoming events. The layout groups related details so students can browse the available clubs and activities. HTML structures the content, while CSS styles the hero area, cards and sections. The practical demonstrates a simple community-focused webpage design.

@@ -1,0 +1,5 @@
+AIM
+To design a campus news webpage for displaying announcements and updates.
+
+PROJECT EXPLANATION
+This project creates a campus news page with a main news feature and a section for the latest updates. It demonstrates how headlines and short news content can be arranged so readers can quickly identify important information. HTML is used to structure the news sections, while CSS provides visual hierarchy and readable spacing. The practical gives experience in creating a simple news-style webpage for sharing campus announcements and activities.
